@@ -66,7 +66,7 @@ run with no network at all, which is the fallback when the wifi dies.
 
 ## Runtimes
 
-- Node >= 22 (via mise), pnpm workspaces.
+- Node >= 26 (via mise), pnpm workspaces.
 - `mise` is not loaded in non-interactive shells: in scripted/tmux contexts run
   `eval "$(~/.local/bin/mise activate bash)"` first, or `pnpm`/`node` are not found.
 - **The two halves trap.** A live agent run needs `CLAUDE_CODE_OAUTH_TOKEN`, which
